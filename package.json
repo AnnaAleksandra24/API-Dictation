@@ -1,0 +1,19 @@
+{
+  "name": "dictations_testing_playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:AnnaAleksandra24/API-Dictation.git",
+  "author": "Anna Aleksandra <aleksandraanna24@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.0"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test-ui": "playwright test --ui",
+    "test-debug": "playwright test --debug",
+    "test-codegen": "playwright codegen",
+    "report": "playwright show-report"
+  }
+}

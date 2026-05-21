@@ -3,7 +3,7 @@ id: TC-DA-0001
 title: "API: Index availability"
 priority: Medium
 status: Active
-type: smoke
+type: ["smoke", "regression"]
 created: 2026-04-05
 updated: 2026-04-05
 ---
@@ -11,30 +11,29 @@ updated: 2026-04-05
 # TC-DA-0001 — API: Index availability
 
 ## Objective
-Validate that the index.json file is reachable at the API Dictation application's base URL and has a valid JSON structure.
+Varify that the index.json file is reachable at the API Dictation application's base URL, responds with HTTP 200 and returns a valid `index.json`.
 
 ## Preconditions
-- The API Dictation application is accessible at the base URL: https://leva13007.github.io/dictations/dics/
-- Internet connection is available
+- The dictations are published and GitHub actions have successfully completed (deployed the `index.json` to the GitHub Pages URL).
 
 ## Test Data
-Base URL: https://leva13007.github.io/dictations/dics/
+Base URL: `https://leva13007.github.io/dictations/dics/index.json`
 
 ## Steps and Expected Results
 
 | Step | Action | Expected Result |
 |------|--------|-----------------|
-| 1    | Send a GET request to https://leva13007.github.io/dictations/dics/index.json | The request succeeds with HTTP status 200 |
+| 1    | Send a GET request to `https://leva13007.github.io/dictations/dics/index.json` | Response status code is `200` |
 | 2    | Parse the response body as JSON | The response body is valid JSON and can be parsed without errors |
 
 ## Screenshots / Attachments (optional)
 
 ## Edge Cases
-- Network timeout or connection failure
-- Invalid JSON structure in the response
-- HTTP status codes other than 200 (e.g., 404, 500)
+- Server is unreachable - request should fail with a network error.
+- Server returns non-200 status - test should fail.
+- Invalid JSON structure in the response.
 
 ## Notes
-This test case ensures the basic availability and integrity of the index.json file for the API Dictation application.
+This is the first smoke-test validating. This test case ensures the basic availability and integrity of the index.json file for the API Dictation application.
 
 ## Related
