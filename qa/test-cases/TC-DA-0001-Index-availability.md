@@ -1,17 +1,17 @@
 ---
 id: TC-DA-0001
-title: "API: Index availability"
+title: "API: Open entry point and fetch index.json"
 priority: Medium
 status: Active
-type: ["smoke", "regression"]
+type: smoke
 created: 2026-04-05
 updated: 2026-04-05
 ---
 
-# TC-DA-0001 — API: Index availability
+# TC-DA-0001 — API: Open entry point and fetch index.json
 
 ## Objective
-Varify that the index.json file is reachable at the API Dictation application's base URL, responds with HTTP 200 and returns a valid `index.json`.
+Varify that `index.json` file is reachable at the API Dictation application's base URL, responds with HTTP 200 and returns a valid `index.json`.
 
 ## Preconditions
 - The dictations are published and GitHub actions have successfully completed (deployed the `index.json` to the GitHub Pages URL).
@@ -24,7 +24,7 @@ Base URL: `https://leva13007.github.io/dictations/dics/index.json`
 | Step | Action | Expected Result |
 |------|--------|-----------------|
 | 1    | Send a GET request to `https://leva13007.github.io/dictations/dics/index.json` | Response status code is `200` |
-| 2    | Parse the response body as JSON | The response body is valid JSON and can be parsed without errors |
+| 2    | Parse the response body as JSON | Response body is a valid JSON object and can be parsed without errors |
 
 ## Screenshots / Attachments (optional)
 
