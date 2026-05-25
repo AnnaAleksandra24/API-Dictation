@@ -3,7 +3,7 @@ id: TC-DA-0002
 title: "API: Validate index.json structure"
 priority: High
 status: Active
-type: fubctional
+type: functional
 created: 2026-04-05
 updated: 2026-04-05
 ---
@@ -44,7 +44,7 @@ Base URL: `https://leva13007.github.io/dictations/dics/index.json`
 ## Edge Cases
 
 ## Notes
-- `duration_sec` is validated s a JavaScript `number` (which covers both integer and float)
+- `duration_sec` is validated as a JavaScript `number` (covers both integer and float)
 
 ## Related
 - TC-DA-0001 — API: Open entry point and fetch index.json
