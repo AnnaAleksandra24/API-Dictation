@@ -11,15 +11,15 @@ updated: 2026-04-05
 # TC-DA-0003 — API: Validate individual dictation (dic.json) structure
 
 ## Objective
-For every dictation listed in the `dics` array of `index.json`, fetch the resource at `dics[i].path` (`dic.json`) and verify that its structure matches the expected schema.
+For every dictation listed in the `dics` array of `index.json`, fetch `dic.json` at `base_url + dics[i].id + /dic.json` and verify that its structure matches the expected schema.
 
 ## Preconditions
 - TC-DA-0001 passes (enrty point is reachable and returns valid JSON)
-- TC-DA-0002 passes (`index.json` has a valid `dics` array with at lest one item, each containing a `path` field)
+- TC-DA-0002 passes (`index.json` has a valid `dics` array with at lest one item, each containing an `id` field)
 
 ## Test Data
 - Base URL: `https://leva13007.github.io/dictations/dics/index.json`
-- Dictation URL pattern: value of `dics[i].path` for each item in the array
+- Dictation URL pattern: `base_url + dics[i].id + /dic.json` for each item in the array
 
 ## Steps and Expected Results
 

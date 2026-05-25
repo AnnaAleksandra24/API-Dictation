@@ -30,7 +30,6 @@ Base URL: `https://leva13007.github.io/dictations/dics/index.json`
 | 5    | Check top-level field `updated_at`              | Value is a date string |
 | 6    | Check top-level field `dics`                    | Value is a non-empty array |
 | 7    | For every item in `dics`, verify `id`           | Value is a string |
-| 8    | For every item in `dics`, verify `path`         | Value is a string |
 | 9    | For every item in `dics`, verify `title`        | Value is a string |
 | 10   | For every item in `dics`, verify `level`        | Value is a string |
 | 11   | For every item in `dics`, verify `sentences`    | Value is a number |
