@@ -20,9 +20,9 @@ For every dictation, verify that `dic.json` metadata is consistent with the actu
 - TC-DA-0004 passes (`playlist.json` is fetchable and each item has a valid `duration_sec` field)
 
 ## Test Data
-- Base URL: `https://leva13007.github.io/dictations/dics/index.json`
-- Dictation URL pattern: `dics[i].path` → `dic.json`
-- Playlist URL pattern: `base_url + dics[i].id + /playlist.json`
+- **Index URL**: `https://leva13007.github.io/dictations/dics/index.json`
+- **Dictation URL pattern**: `dics[i].path` → `dic.json`
+- **Playlist URL pattern**: `base_url + dics[i].id + /playlist.json`
 
 ## Steps and Expected Results
 

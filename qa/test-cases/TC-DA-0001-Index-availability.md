@@ -17,7 +17,7 @@ Varify that `index.json` file is reachable at the API Dictation application's ba
 The dictations are published and GitHub actions have successfully completed (deployed the `index.json` to the GitHub Pages URL).
 
 ## Test Data
-Base URL: `https://leva13007.github.io/dictations/dics/index.json`
+**Index URL**: `https://leva13007.github.io/dictations/dics/index.json`
 
 ## Steps and Expected Results
 

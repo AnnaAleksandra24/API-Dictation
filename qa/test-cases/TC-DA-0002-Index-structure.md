@@ -17,7 +17,7 @@ Verify that `index.json` file returned by the API entry point conforms to the ex
 - TC-DA-0001 passes (enrty point is reachable and returns valid JSON)
 
 ## Test Data
-Base URL: `https://leva13007.github.io/dictations/dics/index.json`
+**Index URL**: `https://leva13007.github.io/dictations/dics/index.json`
 
 ## Steps and Expected Results
 

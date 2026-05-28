@@ -18,8 +18,8 @@ For every dictation listed in the `dics` array of `index.json`, fetch `dic.json`
 - TC-DA-0002 passes (`index.json` has a valid `dics` array with at lest one item, each containing an `id` field)
 
 ## Test Data
-- Base URL: `https://leva13007.github.io/dictations/dics/index.json`
-- Dictation URL pattern: `base_url + dics[i].id + /dic.json` for each item in the array
+- **Index URL**:  `https://leva13007.github.io/dictations/dics/index.json`
+- **Dictation URL pattern**: `base_url + dics[i].id + /dic.json` for each item in the array
 
 ## Steps and Expected Results
 
